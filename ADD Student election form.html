@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CR Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Class Representative Voting</h1>
+
+<div class="container">
+    <h2>Select Your Candidate</h2>
+
+    <button onclick="vote('A')">Vote Candidate A</button>
+    <button onclick="vote('B')">Vote Candidate B</button>
+
+    <h3 id="result">No votes yet</h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+let voteA = 0;
+let voteB = 0;
+
+function vote(candidate) {
+    if(candidate === 'A') {
+        voteA++;
+    } else {
+        voteB++;
+    }
+
+    document.getElementById("result").innerHTML =
+        `Candidate A: ${voteA} votes | Candidate B: ${voteB} votes`;
+}
+
